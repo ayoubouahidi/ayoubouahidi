@@ -37,6 +37,6 @@ I built the Vue.js frontend for Hamza Breezy’s Laravel storefront. Alongside p
 | Master’s in Artificial Intelligence · In progress | FSBM, Casablanca |
 | Architecte en Technologie du Numérique · In progress | 1337 / UM6P, Benguerir |
 | Licence d’Excellence en Intelligence Artificielle | FSBM, Casablanca |
-| Développement d’Applications Mobiles | ISTA NTIC, Safi |
+| Développement d’Applications Mobiles |  NTIC, Safi |
 
 I speak **Arabic** (native), **French** (C1) and **English** (B2).
