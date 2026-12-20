@@ -8,7 +8,7 @@ I’m a **master’s student in Artificial Intelligence at the Faculté des Scie
 
 One of my favorite problems is getting a model to run on the device where someone needs it. For my final-year project at FSBM, that meant putting Arabic sign recognition on an Android phone so it could work entirely offline.
 
-[LinkedIn](https://www.linkedin.com/in/ayoub-ouahidi-390997270/) · [Email](mailto:ouahidi.ayoub2002@gmail.com) · [Repositories](https://github.com/ayoubouahidi?tab=repositories)
+**[Portfolio ↗ ayoubouahidi.me](https://ayoubouahidi.me)** · [LinkedIn](https://www.linkedin.com/in/ayoub-ouahidi-390997270/) · [Email](mailto:ouahidi.ayoub2002@gmail.com) · [Repositories](https://github.com/ayoubouahidi?tab=repositories)
 
 ## Selected work
 
